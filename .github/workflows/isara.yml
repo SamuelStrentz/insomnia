@@ -1,6 +1,6 @@
 # Publie automatiquement chaque nouvelle version de cette appli sur Isara.
 # Le même fichier sert pour toutes les applis : rien à modifier si
-#  - Isara est le dépôt SamuelStrentz/isara (valable aussi depuis un autre compte GitHub) ;
+#  - Isara est le dépôt SamuelStrentz/isara (valable aussi depuis un autre compte GitHub) 
 #  - l'identifiant de l'appli dans Isara est le nom de ce dépôt (ex. dépôt « Macroc » → macroc).
 # Sinon, crée des variables dans Settings → Secrets and variables → Actions → Variables :
 #  ISARA_DEPOT  (ex. moncompte/isara)   ISARA_APPLI  (ex. oenoleptica)
